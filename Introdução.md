@@ -1,7 +1,7 @@
 
 Documentação do projeto PrintServer desenvolvido na disciplina de Tópicos Especiais em Sistemas de Informação. 
 
-*@TODO: Descrever em texto corrido:*
+**@TODO: Descrever em texto corrido:**
 
 - O que?
 - Para quem?/Para quê?
