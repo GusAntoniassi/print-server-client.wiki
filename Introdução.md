@@ -1,4 +1,4 @@
-# Introdução
+
 Documentação do projeto PrintServer desenvolvido na disciplina de Tópicos Especiais em Sistemas de Informação. Expandir introdução
 
 # Links
