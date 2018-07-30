@@ -1,7 +1,7 @@
 
 Documentação do projeto PrintServer desenvolvido na disciplina de Tópicos Especiais em Sistemas de Informação. Expandir introdução
 
-# Links
+## Links
 
 * [Documento de requisitos](#)
 * [Documento de funcionalidades](#)
