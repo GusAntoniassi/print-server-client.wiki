@@ -1,8 +1,13 @@
 ## Introdução
 
+#### O quê?
+
 Este projeto visa construir um aplicativo e sistema para a impressão de arquivos de forma remota em impressoras que não possuem recursos para internet. Os arquivos a serem impressos serão enviados para a nuvem através de um aplicativo para celular, e o comando de impressão será feito a partir do próprio aplicativo.
 
+#### Para quem?/Para quê?
 
+#### Como?
+O aplicativo será desenvolvido para Android versão 4.4 e superiores. O envio dos arquivos para a nuvem será feita através de integração com o Google Drive. Para a comunicação com a impressora será desenvolvida uma imagem do Docker configurado com o CUPS *(Common Unix Printing System)*, sendo necessário apenas instalar o Docker e configurar a impressora no container para realizar a integração.
 
 **@TODO: Descrever em texto corrido:**
 
