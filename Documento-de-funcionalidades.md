@@ -64,3 +64,7 @@
 **E** ordena sua impressão  
 **ENTÃO** imprime o arquivo em questão  
 **E** retorna uma mensagem de sucesso  
+
+# Conexão da impressora ao Orange Pi por meu da porta USB
+
+ 
