@@ -66,6 +66,12 @@
 **ENTÃO** imprime o arquivo em questão  
 **E** retorna uma mensagem de sucesso  
 
+## Cenário 2: falha de comunicação com a nuvem
+**DADO QUE** o usuário solicita o envio de um arquivo para a nuvem  
+**E** o dispositivo não encontra-se conectado a internet  
+**OU** o Orange Pi não esteja conectado a internet  
+**ENTÃO** retornar mensagem de fracasso  
+
 # Conexão da impressora ao Orange Pi por meio da porta USB
 
 **SENDO** um usuário com acesso físico ao Orange Pi  
