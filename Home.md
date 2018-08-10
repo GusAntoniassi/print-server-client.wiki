@@ -6,14 +6,10 @@ Este projeto visa construir um aplicativo e sistema para a impressão de arquivo
 
 #### Para quem?/Para quê?
 
+O projeto visa atender a todas as pessoas com acesso a um smartphone que desejam imprimir arquivos remotamente sem a necessidade de configurar uma impressora com internet.
+
 #### Como?
-O aplicativo será desenvolvido para Android versão 4.4 e superiores. O envio dos arquivos para a nuvem será feita através de integração com o Google Drive. Para a comunicação com a impressora será desenvolvida uma imagem do Docker configurado com o CUPS *(Common Unix Printing System)*, sendo necessário apenas instalar o Docker e configurar a impressora no container para realizar a integração.
-
-**@TODO: Descrever em texto corrido:**
-
-- O que?
-- Para quem?/Para quê?
-- Como?
+O aplicativo será desenvolvido para Android versão 4.4 e superiores. O envio dos arquivos para a nuvem será feita através de integração com o Google Drive. Para a comunicação com a impressora será utilizada a placa Orange Pi PC, conectada diretamente à impressora através da interface USB.
 
 ## Links
 
