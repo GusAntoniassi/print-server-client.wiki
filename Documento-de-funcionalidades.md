@@ -31,7 +31,7 @@
 
 **SENDO** um usuário autenticado e com as permissões necessárias  
 **POSSO** visualizar uma lista de arquivos que foram para nuvem  
-**PARA** fazer alguma coisa legalzona (kkkk)  
+**PARA** saber quais arquivos foram enviados  
 
 ## Cenário 1: atuar com sucesso (ver a lista)
 
@@ -56,7 +56,7 @@
 
 **SENDO** um usuário autenticado e com as permissões necessárias  
 **POSSO** imprimir um arquivo enviado do aplicativo  
-**PARA** terminar a faculdade.
+**PARA** obtê-lo quando tiver acesso físico à impressora.
 
 ## Cenário 1: atuar com sucesso (imprimir)  
 
