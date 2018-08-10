@@ -1,3 +1,4 @@
+
 # Envio de arquivos para a nuvem
 
 **SENDO** um usuário autenticado e com as permissões necessárias  
@@ -35,7 +36,7 @@
 ## Cenário 1: atuar com sucesso (ver a lista)
 
 **DADO QUE** o smartphone está ligado  
-**E** o usuário está na tela dos arquivos enviados  
+**E** o usuário acessa a tela dos arquivos enviados  
 **ENTÃO** exibir uma listagem dos arquivos    
 
 # Visualização de um arquivo enviado
@@ -65,6 +66,38 @@
 **ENTÃO** imprime o arquivo em questão  
 **E** retorna uma mensagem de sucesso  
 
-# Conexão da impressora ao Orange Pi por meu da porta USB
+# Conexão da impressora ao Orange Pi por meio da porta USB
 
- 
+**SENDO** um usuário com acesso físico ao Orange Pi  
+**POSSO** conectar uma impressora à porta USB do Orange Pi  
+**PARA** realizar impressões através do aplicativo
+
+## Cenário 1: atuar com sucesso  
+
+**DADO QUE** o Orange Pi está ligado  
+**E** o usuário conecta uma impressora USB ao aparelho  
+**E** o sistema operacional consegue configurar a impressora corretamente  
+**ENTÃO** as impressões enviadas pelo aplicativo serão realizadas com sucesso  
+
+## Cenário 2: atuar com falha  
+
+**DADO QUE** o Orange Pi está ligado  
+**E** o usuário conecta uma impressora USB ao aparelho  
+**E** o sistema operacional não consegue configurar a impressora corretamente  
+**ENTÃO** as impressões enviadas pelo aplicativo não serão realizadas  
+
+# Sinalização da impressão concluída através de um LED
+
+**SENDO** um usuário com acesso físico ao Orange Pi  
+**POSSO** verificar a  situação da impressão através da cor do LED aceso  
+**PARA** saber se a impressão teve êxito ou não  
+
+## Cenário 1: impressão realizada com sucesso  
+
+**DADO QUE** a impressão foi realizada com sucesso  
+**ENTÃO** o Orange Pi acende um LED verde durante 5 segundos  
+
+## Cenário 2: erro na impressão  
+
+**DADO QUE** por algum motivo a impressão não pode ser realizada  
+**ENTÃO** o Orange Pi acende um LED vermelho durante 5 segundos  
