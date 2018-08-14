@@ -4,5 +4,6 @@ Esse documento tem por objetivo detalhar o funcionamento completo do sistema, al
 
 ## Diagrama  
 
-![](https://drive.google.com/drive/u/1/my-drive)
+## Principais Tecnologias  
 
+## Documentações Auxiliares  
