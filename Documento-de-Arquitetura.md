@@ -1,9 +1,16 @@
 # Introdução  
 
-Esse documento tem por objetivo detalhar o funcionamento completo do sistema, além de reunir diagrama e explicações das principais tecnologias usadas.
+Esse documento tem por objetivo detalhar o funcionamento completo do sistema, além de reunir diagrama e explicações das principais tecnologias usadas.  
+
+## Sobre   
+
+Este sistema foi desenvolvido com a ideia de facilitar o gerenciamento de impressões, visualização de status de documentos e controle de ordem de produção de cópias. Tem por conceito, enviar documentos a servidores de armazenagem remotos (nuvem), fazer o envio até uma plataforma Orange Pi e por ultimo transformar a informação em arquivo físico por meio da impressão. Mas seu principal objetivo é fornecer aos desenvolvedores a aprovação na 4a série de Sistemas de Informação.
 
 ## Diagrama  
 
 ## Principais Tecnologias  
+
+- Nuvem: Funciona como mantedora do arquivo digital até a disponibilidade da impressão. Utilizada no projeto pela facilidade e eficiência.  
+- Orange Pi: Funciona como receptor dos arquivos da nuvem e indicador de sucesso da impressão. Compõe o projeto peçla simplicidade em face a outros equipamentos com mesma função.  
 
 ## Documentações Auxiliares  
