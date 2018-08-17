@@ -16,3 +16,7 @@ Este sistema foi desenvolvido com a ideia de facilitar o gerenciamento de impres
 - Orange Pi: Funciona como receptor dos arquivos da nuvem e indicador de sucesso da impressão. Compõe o projeto peçla simplicidade em face a outros equipamentos com mesma função.  
 
 ## Documentações Auxiliares  
+
+- [Documentação de Código - Android](https://github.com/GusAntoniassi/print-server-client/wiki/Documenta%C3%A7%C3%A3o-de-C%C3%B3digo---Android) 
+- [Documentação de Código - NodeJS](#)
+- [Documentação de Hardware](#) 
