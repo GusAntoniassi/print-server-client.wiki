@@ -16,4 +16,4 @@ O aplicativo será desenvolvido para Android versão 4.4 e superiores. O envio d
 * [Documento de requisitos](https://github.com/GusAntoniassi/print-server-client/wiki/Documento-de-requisitos)
 * [Documento de funcionalidades](https://github.com/GusAntoniassi/print-server-client/wiki/Documento-de-funcionalidades)
 * [Documento de código e hardware](#)
-* [Documento de arquitetura](#)
+* [Documento de arquitetura](https://github.com/GusAntoniassi/print-server-client/wiki/Documento-de-Arquitetura)
