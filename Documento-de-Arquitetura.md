@@ -8,6 +8,8 @@ Este sistema foi desenvolvido com a ideia de facilitar o gerenciamento de impres
 
 ## Diagrama  
 
+![](https://i.imgur.com/Eu1qZUG.png)
+
 ## Principais Tecnologias  
 
 - Nuvem: Funciona como mantedora do arquivo digital até a disponibilidade da impressão. Utilizada no projeto pela facilidade e eficiência.  
