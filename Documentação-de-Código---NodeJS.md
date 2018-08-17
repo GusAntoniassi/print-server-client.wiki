@@ -44,3 +44,9 @@ Os métodos criados deverão utilizar comentários JSDoc com uma descrição, to
  */
 function sinalizaImpressaoConcluida(sucesso) { }
 ```
+
+## Ferramentas e recursos
+- [NodeJS](https://nodejs.org/en/) - Interpretador de código JavaScript utilizado no projeto
+- [NPM](https://www.npmjs.com/) - Gerenciador de dependências
+- [PM2](http://pm2.keymetrics.io/) - Gerenciador de processos
+- [MQTT](http://mqtt.org/) - Protocolo M2M voltado para Internet das Coisas
