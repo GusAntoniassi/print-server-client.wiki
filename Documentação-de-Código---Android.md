@@ -10,3 +10,13 @@ Para documentação de código Android, será utilizado o Javadoc que já é int
 
 A Activity deverá conter um cabeçalho, com comentários javadoc(/** */), informando o autor (@author) e uma descrição da tela, os frameworks ou bibliotecas utilizadas e os links de modelos.
 Os métodos utilizados deverão seguir comentários javadoc informando uma descrição, todos os parâmetros e retornos explicados. Na descrição, Explicar a lógica do método.
+
+
+```
+/**
+* @author Danielle Faria
+*
+* Classe principal que vai estanciar os Fragments
+* e gerenciar o NavigationDrawer
+*/
+```
