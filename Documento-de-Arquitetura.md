@@ -18,5 +18,5 @@ Este sistema foi desenvolvido com a ideia de facilitar o gerenciamento de impres
 ## Documentações Auxiliares  
 
 - [Documentação de Código - Android](https://github.com/GusAntoniassi/print-server-client/wiki/Documenta%C3%A7%C3%A3o-de-C%C3%B3digo---Android) 
-- [Documentação de Código - NodeJS](#)
-- [Documentação de Hardware](#) 
+- [Documentação de Código - NodeJS](https://github.com/GusAntoniassi/print-server-client/wiki/Documenta%C3%A7%C3%A3o-de-C%C3%B3digo---NodeJS)
+- [Documentação de Hardware](https://github.com/GusAntoniassi/print-server-client/wiki/Documenta%C3%A7%C3%A3o-de-hardware) 
