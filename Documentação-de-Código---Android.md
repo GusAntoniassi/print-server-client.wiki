@@ -2,7 +2,8 @@
 Está página tem por objetivo definir os modelos de documentação para códigos utilizados no projeto PrintServer Client.
 A documentação de código será separada em: Documentação para código Android e Documentação para código Arduíno; separadas por seções neste documento.
 
-##Linguagem Java e Android Studio
+## Linguagem Java e Android Studio
+
 O Android é uma plataforma de software que permite criar aplicativos para dispositivos móveis,
 como smartphones e tablets.
 O Android foi desenvolvido pela Google, e posteriormente pela OHA (Open Handset Alliance),
