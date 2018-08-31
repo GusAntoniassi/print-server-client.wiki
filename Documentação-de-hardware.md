@@ -12,7 +12,6 @@ A placa utiliza o chip Allwinner H3, que conta com o processador Cortex-A7 Quad-
 - [Orange PI PC H3](https://pt.aliexpress.com/item/Orange-Pi-PC-linux-and-android-mini-PC-Beyond-Raspberry-Pi-2/32448079125.html) - R$ 66,95
 - [Cartão SD Kingston 8GB](https://pt.aliexpress.com/item/Kingston-Microsd-Card-SDHC-UHS-I8GB-16GB-32GB-64GB-128GB-C10-Memory-Card-Class-10-TF/32575396620.html) - R$ 23,88 
 - [2 LEDs + 2 resistores 220ohm](https://pt.aliexpress.com/item/Three-color-Red-Green-Yellow-LED-Lamp-experimental-package-include-30pcs-LED-30pcs-resistance-Suitable-for/32728834332.html) - R$ 1,61
-- Impressora
 
 ## Links úteis
 - [Página oficial do Orange Pi PC](http://www.orangepi.org/orangepipc/)
