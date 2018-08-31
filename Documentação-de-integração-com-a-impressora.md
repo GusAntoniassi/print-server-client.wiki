@@ -1,6 +1,6 @@
 # Introdução
 
-Esse documento tem por finalidade documentar o processo de instalação de uma impressora em uma placa Raspberry. 
+Esse documento tem por finalidade documentar o processo de instalação de uma impressora em uma placa Orange Pi. 
 
 ## CUPS
 
@@ -8,11 +8,11 @@ Antes de prosseguir com a instalação da impressora na placa, algumas explicaç
 
 ## Instalação
 
-A instalação da impressora no Raspberry se dará através do CUPS. Para instalar o CUPS seguimos os seguintes passos:  
+A instalação da impressora no Orange Pi se dará através do CUPS. Para instalar o CUPS seguimos os seguintes passos:  
 `sudo apt-get install cups`  
 
-Para usarmos as mesmas credenciais do RaspbianOS no CUPS:  
-`sudo usermod -a -G lpadmin pi`  
+Para usarmos as mesmas credenciais do ArmbianOS no CUPS:  
+`sudo usermod -a -G lpadmin usuario`
 
 Depois abrimos o ficheiro de configuração **/etc/cups/cupsd.conf** e alterar o seguinte:  
 Comentamos a linha:  
@@ -24,7 +24,7 @@ E acrescentamos:
 Depois de instalado o serviço, basta iniciá-lo:  
 `sudo /etc/init.d/cups start`  
 
-Por ultimo, acessar na mesma rede que o PI o endereço /631">/631">/631">http://<IP_do_PI>/631
+Por ultimo, acessar na mesma rede que o PI o endereço http://<endereco_ip>:631
 
 ### Referencias:  
 https://pplware.sapo.pt/informacao/tutorial-raspberry-pi-como-configurar-uma-impressora-usb/  
