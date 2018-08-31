@@ -25,3 +25,7 @@ Depois de instalado o serviço, basta iniciá-lo:
 `sudo /etc/init.d/cups start`  
 
 Por ultimo, acessar na mesma rede que o PI o endereço /631">/631">/631">http://<IP_do_PI>/631
+
+### Referencias:  
+https://pplware.sapo.pt/informacao/tutorial-raspberry-pi-como-configurar-uma-impressora-usb/  
+https://www.raspberrypi.org/forums/viewtopic.php?t=47585  
