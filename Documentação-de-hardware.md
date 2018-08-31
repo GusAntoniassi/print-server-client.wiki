@@ -6,7 +6,7 @@ A placa utiliza o chip Allwinner H3, que conta com o processador Cortex-A7 Quad-
 
 ![Orange Pi PC e uma descrição de seus periféricos](https://http2.mlstatic.com/orange-pi-pc-plus-quad-core-hdmi-raspberry-arduino-D_NQ_NP_877826-MLB25995065559_092017-F.jpg)
 
-@TODO: Anexar diagrama de conexão c/ leds e impressora
+![Diagrama de hardware](https://i.imgur.com/nJeIod2.png)
 
 ## Precificação 
 - [Orange PI PC H3](https://pt.aliexpress.com/item/Orange-Pi-PC-linux-and-android-mini-PC-Beyond-Raspberry-Pi-2/32448079125.html) - R$ 66,95
