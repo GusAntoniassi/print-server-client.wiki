@@ -4,7 +4,7 @@ O Orange Pi PC é uma das placas fornecidas pela Xunlong, e possui suporte a div
 
 A placa utiliza o chip Allwinner H3, que conta com o processador Cortex-A7 Quad-Core com 1.2GHz de frequência e a GPU Mali400MP2  com 600MHz de frequência. Além disso, a placa possui 1GB de memória RAM DDR3, entradas RJ45 para Ethernet, entradas de vídeo e três portas USB.
 
-![Orange Pi PC e uma descrição de seus periféricos](https://http2.mlstatic.com/orange-pi-pc-plus-quad-core-hdmi-raspberry-arduino-D_NQ_NP_877826-MLB25995065559_092017-F.jpg)
+![Orange Pi PC e uma descrição de seus periféricos](https://i.imgur.com/B0Vc3em.png)
 
 ![Diagrama de hardware](https://i.imgur.com/7UMjqqg.png)
 
