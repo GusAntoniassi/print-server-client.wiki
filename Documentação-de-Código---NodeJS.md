@@ -45,6 +45,9 @@ Os métodos criados deverão utilizar comentários JSDoc com uma descrição, to
 function sinalizaImpressaoConcluida(sucesso) { }
 ```
 
+## Integração com o Google Drive
+A integração com o Google Drive será utilizada para baixar o arquivo solicitado e enviá-lo para a impressora. Será utilizado o [Client NodeJS para as APIs do Google](http://google.github.io/google-api-nodejs-client/) e um exemplo de utilização pode ser encontrado [aqui](https://github.com/google/google-api-nodejs-client/blob/master/samples/drive/download.js)
+
 ## Ferramentas e recursos
 - [NodeJS](https://nodejs.org/en/) - Interpretador de código JavaScript utilizado no projeto
 - [NPM](https://www.npmjs.com/) - Gerenciador de dependências
