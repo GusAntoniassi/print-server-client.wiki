@@ -23,6 +23,6 @@ O aplicativo receberá os arquivos para impressão através do upload de arquivo
 
 ***
 
-**Requisito 5**: _Envio de solicitação de impressão através de notificação push._
+**Requisito 5**: _Envio de solicitação de impressão através de mensagem._
 
-O aplicativo enviará uma notificação push ao Orange Pi quando for solicitar uma impressão, utilizando para isto o Firebase.
+O aplicativo enviará uma mensagem ao WebSocket quando for solicitar uma impressão, utilizando para isto o protocolo MQTT.
