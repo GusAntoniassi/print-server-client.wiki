@@ -33,3 +33,6 @@ Para documentação de código Android, será utilizado o Javadoc que já é int
 * e gerenciar o NavigationDrawer
 */
 ```
+
+### Integração com o Google Drive
+A integração com o Google Drive será utilizada para baixar o arquivo solicitado e enviá-lo para a impressora. Será utilizado o recursos de impressão Java. 2D Printing API ("Printing API"). Para ser redirecionado para um exemplo de utilização [clique aqui](https://github.com/giullianomorroni/API/blob/master/impressao.java).
