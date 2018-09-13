@@ -6,7 +6,7 @@ Este projeto visa construir um aplicativo e sistema para a impressão de arquivo
 
 #### Para quem?/Para quê?
 
-O projeto visa atender a todas as pessoas com acesso a um smartphone que desejam imprimir arquivos remotamente sem a necessidade de configurar uma impressora com internet.
+O projeto visa atender a todas as pessoas com acesso a um smartphone que desejam imprimir arquivos remotamente sem a necessidade de adquirir e configurar uma impressora com internet.
 
 #### Como?
 O aplicativo será desenvolvido para Android versão 4.4 e superiores. O envio dos arquivos para a nuvem será feita através de integração com o Google Drive. Para a comunicação com a impressora será utilizada a placa Orange Pi PC, conectada diretamente à impressora através da interface USB.
